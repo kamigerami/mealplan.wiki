@@ -1,12 +1,9 @@
 ## 1 - Onboarding:
 
-### Welcome Screen
-Greet users with an engaging and visually appealing welcome screen that briefly explains the app's purpose and benefits.
-
-### Landing Page
+### Landing Page ✅ 
 Create an engaging and visually appealing landing page that explains the app's purpose, benefits, and key features. Include a call-to-action (CTA) button, such as "Get Started" or "Sign Up," which leads users to the signup/sign-in page.
 
-### Signup/Sign-in Page
+### Signup/Sign-in Page ✅ 
 Design a user-friendly signup/sign-in page that offers various sign-up options, such as email, Google, Facebook, or Apple. Keep the process simple and quick, ensuring that users can easily create an account or sign in to an existing one.
 
 ### Dietary Preferences
