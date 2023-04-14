@@ -6,6 +6,15 @@ Create an engaging and visually appealing landing page that explains the app's p
 ### Signup/Sign-in Page ✅ 
 Design a user-friendly signup/sign-in page that offers various sign-up options, such as email, Google, Facebook, or Apple. Keep the process simple and quick, ensuring that users can easily create an account or sign in to an existing one.
 
+### First login - Onboarding flow
+After the user signs up or logs in for the first time, redirect them to a dedicated onboarding flow rather than the settings or dashboard page. This onboarding flow should guide the user through configuring their Dietary Preferences, Dietary Restrictions, and Allergies. This approach ensures that users provide essential information right away, which helps personalize their experience from the start.
+
+After the user completes the onboarding flow, redirect them to the dashboard. The dashboard should already incorporate the user's preferences, demonstrating the app's value and personalization. You can also include a brief tour to highlight the dashboard's main features.
+
+In the dashboard, you can add a small banner or notification prompting users to visit the settings page for further configuration options. Make sure this banner is noticeable but not intrusive. You can dismiss it permanently once the user visits the settings page or after a certain number of logins.
+
+In the settings page, allow users to modify their preferences, restrictions, and allergies. You can also include other configuration options that were not part of the onboarding flow.
+
 ### Dietary Preferences
 Ask users about their preferred cuisines, favorite foods, and any dislikes. This could be done using a multi-select list or checkboxes for common options and a search bar for additional preferences.
 
